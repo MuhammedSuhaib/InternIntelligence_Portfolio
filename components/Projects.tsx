@@ -185,7 +185,7 @@ const projects = [{
 },
   // CLI
   {
-    link: `https://github.com/MuhammedSuhaib/uvpy/blob/master/atm.py`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/atm`,
     title: "OOP Python CLI ATM",
     description:
       "An OOP-based terminal tool using uv for fast package management, styled with pyfiglet and colorama.",
@@ -206,58 +206,58 @@ const projects = [{
     image: "/ghoost.jpg",
   },
   {
-    link: `https://github.com/MuhammedSuhaib/Fast-Quiz`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/quiz`,
     title: "CLI Quiz App",
     description:
       "A CLI-based quiz app built with TypeScript, Inquirer, and Chalk.",
     image: "/Quiz.jpg",
   },
   {
-    link: `https://github.com/MuhammedSuhaib/Adventure-game`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/adventure-game`,
     title: "CLI Adventure Game",
     description:
       "A text-based adventure game created with TypeScript and CLI libraries.",
     image: "/g.jpg",
   },
   {
-    link: `https://github.com/MuhammedSuhaib/Student-Management-System`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/student-management-system`,
     title: "CLI Student Management System",
     description: "A CLI-based student management system built with TypeScript.",
     image: "/Std.jpg",
   },
   {
-    link: `https://github.com/MuhammedSuhaib/TODOS`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/todo-list`,
     title: "CLI To-Do App",
     description:
       "A simple CLI to-do list application using TypeScript and Inquirer.",
     image: "/todos.jpg",
   },
   {
-    link: `https://github.com/MuhammedSuhaib/ATM`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/atm`,
     title: "CLI ATM Simulator",
     description: "A command-line ATM simulation built with TypeScript.",
     image: "/atm.jpg",
   },
   {
-    link: `https://github.com/MuhammedSuhaib/currency_converter`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/currency-converter`,
     title: "CLI Currency Converter",
     description: "A CLI app for converting currencies using TypeScript.",
     image: "/crr.jpg",
   },
   {
-    link: `https://github.com/MuhammedSuhaib/word_counter.git`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/word-counter`,
     title: "CLI Word Counter",
     description: "A word-counting tool built for the terminal.",
     image: "/w.jpg",
   },
   {
-    link: `https://github.com/MuhammedSuhaib/Guess-the-Number-Game`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/number-guessing-game`,
     title: "CLI Number Guessing Game",
     description: "A CLI game where users guess a number.",
     image: "/guess.jpg",
   },
   {
-    link: `https://github.com/MuhammedSuhaib/smple_calculator`,
+    link: `https://github.com/MuhammedSuhaib/typescript-node-projects/tree/main/calculator`,
     title: "CLI Calculator",
     description: "A simple command-line calculator using TypeScript.",
     image: "/Simple.jpg",

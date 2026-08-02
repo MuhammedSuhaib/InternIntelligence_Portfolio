@@ -19,7 +19,7 @@ const projects = [{
   link: `https://shortifye.netlify.app/`,
   title: "🎬 Shortify AI – Smart Video Shorts Generator",
   description: "Shortify AI is a powerful Streamlit-based app that transforms long videos into perfectly sized YouTube Shorts, Instagram Reels, and TikTok clips — automatically enhanced with AI-generated titles, descriptions, and SEO-friendly filenames.",
-  image: "https://raw.githubusercontent.com/MuhammedSuhaib/shortify-ai-landing/main/public/Shortify.gif",
+  image: "https://www.youtube.com/embed/YNpNkH-B-Ag",
 },
 {
   link: `https://console-to-cloud.netlify.app/`,

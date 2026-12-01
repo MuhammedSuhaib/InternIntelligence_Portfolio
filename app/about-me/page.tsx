@@ -12,7 +12,7 @@ interface HistoryItem {
 }
 
 export default async function Timeline() {
-    const { history, profile } = await getPortfolioData();
+    const { history } = await getPortfolioData();
     const levels: HistoryItem[] = history ?? [];
     return (
         <div className="min-h-screen flex flex-col items-center justify-center py-10 px-5 size-full ">

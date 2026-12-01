@@ -1,3 +1,4 @@
+import { getPortfolioData } from "@/lib/data";
 import { Github, House, Linkedin, Mailbox } from "lucide-react";
 import { Merienda, Montserrat } from "next/font/google";
 import Link from "next/link";
@@ -5,26 +6,14 @@ import Link from "next/link";
 const merienda = Merienda({ subsets: ["latin"], weight: ["400", "700"] });
 const montserrat = Montserrat({ subsets: ["latin"], weight: ["300", "400", "600"] });
 
-export default function Timeline() {
-    const levels = [
-        { year: "2025-06", text: "Learning agentic AI with OpenAI SDK." },
-        { year: "2025-05", text: "Explored Python basics, OOP, Streamlit, and Google Colab" },
-        { year: "2025-01", text: "Working on a presentation 'Learn Computing in 0 Day.'" },
-        { year: "2025-01", text: "Completed front-end development training from GIAIC." },
-        { year: "2024-08", text: "Developed an interest in internet security & backdoors." },
-        { year: "2024", text: "Completed TypeScript course from GIAIC." },
-        { year: "2023-12", text: "Taught basic computing to two young students." },
-        { year: "2023-09", text: "Learned fundamentals of web development (HTML, CSS, JavaScript)." },
-        { year: "2023-07", text: "Passed aptitude test at GIAIC." },
-        { year: "2023", text: "Discovered AI-driven websites." },
-        { year: "2023", text: "Learned Urdu typing." },
-        { year: "2023", text: "Advanced skills in Photoshop." },
-        { year: "2022-2023", text: "Enhanced design skills with Canva." },
-        { year: "2021-2023", text: "Completed FSC (Pre-Engineering) from SM Science." },
-        { year: "2020-2021", text: "Completed Graphic Designing course from DigiSkills." },
-        { year: "2007-2021", text: "Completed CIT & Basics of Computing from SCOSIT School." },
-        { year: "2007-2021", text: "Passed Matriculation from SCOSIT School." }
-    ];
+interface HistoryItem {
+    year: string;
+    text: string;
+}
+
+export default async function Timeline() {
+    const { history, profile } = await getPortfolioData();
+    const levels: HistoryItem[] = history ?? [];
     return (
         <div className="min-h-screen flex flex-col items-center justify-center py-10 px-5 size-full ">
             <section className="max-w-3xl text-center text-white mb-10">
